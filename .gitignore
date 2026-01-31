@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# Playwright outputs
+playwright-report/
+test-results/
+
+# Allure
+allure-results/
+allure-report/
+
+# Environment files
+.env
+
+# Auth / state files
+state.json
+
+# Screenshots (optional but recommended)
+*.png
